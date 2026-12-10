@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kruzen-prompt-fusion",
+  "description": "Kruzen Prompt Fusion Studio v3.0 \u2014 26 slash commands, 45+ ready-to-use presets, 10 studio rooms, voice/silent audio modes, and algorithmic random fusion.",
+  "owner": {
+    "name": "Gandzar Subagja (DEV BAGJA / KruzenLab)",
+    "url": "https://bagja.dev"
+  },
+  "plugins": [
+    {
+      "name": "kruzen-prompt-fusion",
+      "description": "26 modular slash skills + 45+ presets + 10 studios + voice/silent audio + algorithmic fusion calculator.",
+      "source": "./",
+      "category": "creative",
+      "homepage": "https://bagja.dev"
+    }
+  ]
+}

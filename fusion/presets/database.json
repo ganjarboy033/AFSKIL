@@ -1,0 +1,547 @@
+{
+  "studios_10": {
+    "01_karpet_bulu_cream": "Bright minimalist aesthetic studio with a thick cream faux-fur plush rug on the floor, warm off-white plaster wall, arched standing mirror, soft morning sunlight through sheer linen curtains",
+    "02_korea_minimalist": "Clean Korean fashion lookbook studio, matte ivory cyclorama wall, light natural oak wood flooring, soft diffused daylight, uncluttered boutique luxury",
+    "03_kamar_estetik": "Cozy aesthetic bedroom OOTD corner, neutral beige linen bedding, warm bedside mushroom lamp, full-length wooden mirror, relatable home vibe",
+    "04_streetwear_loft": "Urban minimalist raw concrete loft studio, warm tungsten floor lamp, sleek black metal clothing rack softly blurred in background",
+    "05_kafe_aesthetic": "Sunlit aesthetic minimalist cafe corner, travertine stone table, warm rattan chair, soft indoor tropical plant shadow on cream wall",
+    "06_walk_in_closet": "Modern boutique walk-in closet studio, warm LED strip shelving, neatly hung pastel wardrobe in soft background bokeh, plush neutral carpet",
+    "07_rooftop_golden_hour": "Open minimalist rooftop terrace during golden hour, warm concrete parapet, soft orange sunset sky glow, gentle evening breeze",
+    "08_taman_bunga_soft": "Outdoor aesthetic courtyard garden with soft white gravel path, blooming pastel hydrangeas, dappled sunlight filtering through tree leaves",
+    "09_neon_cyber_studio": "Dark moody creative studio with subtle violet and cyan LED rim tubes, glossy dark floor reflections, modern streetwear editorial vibe",
+    "10_vintage_wood_gallery": "Warm vintage wooden gallery room, herringbone parquet floor, classic white wainscoting wall, framed minimalist art, soft afternoon window light"
+  },
+  "face_and_body_modes": {
+    "faceless_dagu_bawah": "Faceless fashion lookbook framing cropped strictly from the chin and collarbone down to the shoes, head completely out of frame, 100% focus on outfit and hand gesture",
+    "faceless_pinggang_bawah": "Waist-down faceless framing focusing on trousers, skirt drape, belt detail, and footwear movement",
+    "faceswap_ready": "Clear unobstructed three-quarter front face angle (0 to 30 degrees), even soft facial lighting, sharp facial geometry ready for custom user face swap",
+    "model_hijab_casual": "Early-20s Indonesian woman wearing a neat matching pashmina hijab, natural warm skin tone, slender-average realistic proportions",
+    "model_non_hijab_indo": "Early-20s Indonesian woman with natural dark hair in a loose claw-clip or soft waves, realistic skin pores, relatable everyday beauty",
+    "model_pria_casual": "Early-20s Indonesian man with clean casual styling, relaxed confident posture, realistic skin texture",
+    "model_anime_hybrid": "Stylized anime character face blended seamlessly with a realistic human body, authentic skin shading on hands, and real-world fabric physics"
+  },
+  "poses_and_actions": {
+    "melambai_tersenyum": "Model looks toward the camera with a warm genuine smile and gives a gentle friendly wave of the hand at chest height, natural breathing",
+    "pegang_kain": "Model gently pinches and rubs the fabric edge between fingers to demonstrate softness, stretch, and material thickness",
+    "jalan_santaislow": "Model walks slowly and confidently toward the camera with relaxed posture while the garment fabric sways naturally with each step",
+    "putar_siluet": "Model performs a smooth 45-to-180 degree half-turn sway so the loose outfit flares gracefully and shows back silhouette",
+    "rapikan_kerah_hijab": "Candid everyday gesture of smoothing the collar, button, or tucking hijab/hair neatly behind the ear",
+    "pose_cermin": "Casual mirror OOTD stance holding smartphone at chest level in front of an arched standing mirror",
+    "pose_saku_santai": "Relaxed standing pose with one hand tucked casually into pocket and weight shifted naturally onto one hip",
+    "duduk_estetik": "Sitting gracefully on a minimalist boucle stool on the fluffy carpet, showcasing skirt or trouser drape"
+  },
+  "camera_movements": {
+    "tilt_up": "Slow vertical camera tilt-up starting from the shoes on the floor smoothly rising to full-body framing, gimbal stabilized",
+    "tilt_down": "Smooth vertical camera tilt-down from shoulders/collar down to the hemline and footwear",
+    "dolly_in": "Smooth motorized dolly-in camera movement slowly approaching the outfit to reveal fine fabric weave, stitching, and buttons",
+    "dolly_out": "Gradual dolly-out pull-back revealing the full outfit together with the aesthetic studio room",
+    "follow_tracking": "Smooth backward tracking camera moving in sync with the model's walking pace, locking full-body framing",
+    "orbit_arc": "Smooth 120-degree cinematic arc camera movement orbiting around the model to showcase 3D side and back silhouette",
+    "truck_right": "Steady horizontal tracking truck-right movement parallel to the model",
+    "low_angle_hero": "Subtle low-angle framing looking slightly upward to make the model look taller and elongate garment proportions"
+  },
+  "jj_modes": {
+    "no_jj_clean": "Steady cinematic gimbal stabilization, zero artificial shake, pure smooth motion",
+    "jj_tipis": "Subtle rhythmic vertical beat bounce and gentle micro-zoom pulse synced to a chill beat, keeping fabric texture crisp",
+    "jj_horizontal": "Energetic horizontal side-to-side X-axis camera shake impulse on beat drops",
+    "jj_vertikal": "Snappy vertical up-down Y-axis camera bounce impulse with clean elastic recovery",
+    "jj_acak": "Organic multi-axis random handheld camera jitter combining X, Y, and subtle roll impulses",
+    "jj_biasa": "Classic viral TikTok beat-synced zoom-in punch with alternating diagonal shake and smooth rebound"
+  },
+  "audio_modes": {
+    "silent_no_audio": "MODE NON-SUARA (MUTE / VISUAL ONLY): Pure visual generation with zero speech or dialogue; ideal for overlaying trending TikTok/Reels background music later",
+    "silent_asmr_foley": "MODE NON-SUARA + ASMR FOLEY: No voiceover speech; crisp subtle ambient foley of soft fabric rustling, gentle footsteps on plush carpet, and camera shutter click",
+    "voice_review_jujur": "MODE SUARA (VOICEOVER REVIEW JUJUR): Friendly, conversational Indonesian female/male voiceover tone ('Jujur awalnya ragu sama bahannya, tapi pas dateng...'), natural pacing, soft lo-fi BGM at 15% volume",
+    "voice_racun_energetic": "MODE SUARA (VOICEOVER RACUN TIKTOK ENERGETIK): Upbeat, enthusiastic Indonesian affiliate voiceover with punchy 3-second hook, fast clear articulation, synced to upbeat pop/breakbeat BGM",
+    "voice_soft_aesthetic": "MODE SUARA (VOICEOVER SOFT AESTHETIC / WHISPER): Calm, warm, soothing ASMR-style Indonesian narration over soft acoustic piano instrumental",
+    "voice_dubbing_lipsync": "MODE SUARA (DIRECT TALKING / LIP-SYNC): Model speaks directly toward the camera with natural lip movement, warm facial expression, and clear studio vocal acoustics"
+  },
+  "lighting_and_style": {
+    "ugc_daylight": "True-color soft diffused natural window daylight, authentic flagship smartphone UGC camera look, zero plastic AI sheen",
+    "editorial_softbox": "Commercial octabox key light with subtle rim light, crisp high-fashion lookbook clarity",
+    "golden_warm": "Warm golden hour sunbeams casting soft diagonal window shadows, 35mm Kodak Portra 400 analog warmth",
+    "anime_hybrid_lit": "Soft studio rim lighting blending stylized anime character shading with photorealistic cloth weave"
+  },
+  "curated_40_presets": {
+    "P01": {
+      "title": "Affiliate Hijab Karpet Bulu Classic",
+      "modules": [
+        "model_hijab_casual",
+        "01_karpet_bulu_cream",
+        "pegang_kain",
+        "tilt_up",
+        "no_jj_clean",
+        "voice_review_jujur",
+        "ugc_daylight"
+      ]
+    },
+    "P02": {
+      "title": "Faceless Dagu-Bawah Soft Carpet",
+      "modules": [
+        "faceless_dagu_bawah",
+        "01_karpet_bulu_cream",
+        "pegang_kain",
+        "dolly_in",
+        "no_jj_clean",
+        "silent_asmr_foley",
+        "ugc_daylight"
+      ]
+    },
+    "P03": {
+      "title": "FaceSwap Ready Melambai & Tersenyum",
+      "modules": [
+        "faceswap_ready",
+        "02_korea_minimalist",
+        "melambai_tersenyum",
+        "dolly_in",
+        "no_jj_clean",
+        "voice_dubbing_lipsync",
+        "editorial_softbox"
+      ]
+    },
+    "P04": {
+      "title": "Walk Follow + JJ Tipis Chill",
+      "modules": [
+        "model_non_hijab_indo",
+        "01_karpet_bulu_cream",
+        "jalan_santaislow",
+        "follow_tracking",
+        "jj_tipis",
+        "silent_no_audio",
+        "ugc_daylight"
+      ]
+    },
+    "P05": {
+      "title": "Faceless Celana/Rok Pinggang-Bawah",
+      "modules": [
+        "faceless_pinggang_bawah",
+        "02_korea_minimalist",
+        "jalan_santaislow",
+        "follow_tracking",
+        "no_jj_clean",
+        "voice_racun_energetic",
+        "ugc_daylight"
+      ]
+    },
+    "P06": {
+      "title": "Orbit 180 Siluet Gamis/Dress",
+      "modules": [
+        "model_hijab_casual",
+        "01_karpet_bulu_cream",
+        "putar_siluet",
+        "orbit_arc",
+        "no_jj_clean",
+        "voice_soft_aesthetic",
+        "golden_warm"
+      ]
+    },
+    "P07": {
+      "title": "Streetwear Loft + JJ Horizontal",
+      "modules": [
+        "model_pria_casual",
+        "04_streetwear_loft",
+        "pose_saku_santai",
+        "low_angle_hero",
+        "jj_horizontal",
+        "silent_no_audio",
+        "editorial_softbox"
+      ]
+    },
+    "P08": {
+      "title": "Kamar Estetik Mirror OOTD",
+      "modules": [
+        "model_non_hijab_indo",
+        "03_kamar_estetik",
+        "pose_cermin",
+        "tilt_up",
+        "jj_tipis",
+        "voice_review_jujur",
+        "ugc_daylight"
+      ]
+    },
+    "P09": {
+      "title": "Anime-Realism Hybrid Lookbook",
+      "modules": [
+        "model_anime_hybrid",
+        "02_korea_minimalist",
+        "jalan_santaislow",
+        "follow_tracking",
+        "no_jj_clean",
+        "silent_no_audio",
+        "anime_hybrid_lit"
+      ]
+    },
+    "P10": {
+      "title": "FaceSwap + JJ Biasa Viral Transition",
+      "modules": [
+        "faceswap_ready",
+        "06_walk_in_closet",
+        "putar_siluet",
+        "orbit_arc",
+        "jj_biasa",
+        "voice_racun_energetic",
+        "editorial_softbox"
+      ]
+    },
+    "P11": {
+      "title": "Faceless Pegang Kain Macro Detail",
+      "modules": [
+        "faceless_dagu_bawah",
+        "05_kafe_aesthetic",
+        "pegang_kain",
+        "dolly_in",
+        "no_jj_clean",
+        "silent_asmr_foley",
+        "ugc_daylight"
+      ]
+    },
+    "P12": {
+      "title": "Golden Hour Rooftop Flow",
+      "modules": [
+        "model_hijab_casual",
+        "07_rooftop_golden_hour",
+        "putar_siluet",
+        "orbit_arc",
+        "no_jj_clean",
+        "voice_soft_aesthetic",
+        "golden_warm"
+      ]
+    },
+    "P13": {
+      "title": "Kafe Aesthetic Duduk Santai",
+      "modules": [
+        "model_non_hijab_indo",
+        "05_kafe_aesthetic",
+        "duduk_estetik",
+        "dolly_in",
+        "no_jj_clean",
+        "voice_review_jujur",
+        "ugc_daylight"
+      ]
+    },
+    "P14": {
+      "title": "Neon Cyber Streetwear + JJ Acak",
+      "modules": [
+        "model_pria_casual",
+        "09_neon_cyber_studio",
+        "jalan_santaislow",
+        "follow_tracking",
+        "jj_acak",
+        "silent_no_audio",
+        "editorial_softbox"
+      ]
+    },
+    "P15": {
+      "title": "Walk-In Closet Rapikan Hijab/Kerah",
+      "modules": [
+        "model_hijab_casual",
+        "06_walk_in_closet",
+        "rapikan_kerah_hijab",
+        "dolly_in",
+        "no_jj_clean",
+        "voice_soft_aesthetic",
+        "editorial_softbox"
+      ]
+    },
+    "P16": {
+      "title": "Taman Bunga Soft + Melambai",
+      "modules": [
+        "model_non_hijab_indo",
+        "08_taman_bunga_soft",
+        "melambai_tersenyum",
+        "dolly_out",
+        "no_jj_clean",
+        "voice_dubbing_lipsync",
+        "golden_warm"
+      ]
+    },
+    "P17": {
+      "title": "Vintage Wood Gallery Editorial",
+      "modules": [
+        "model_hijab_casual",
+        "10_vintage_wood_gallery",
+        "pose_saku_santai",
+        "truck_right",
+        "no_jj_clean",
+        "silent_asmr_foley",
+        "golden_warm"
+      ]
+    },
+    "P18": {
+      "title": "Faceless + JJ Vertikal Punch",
+      "modules": [
+        "faceless_dagu_bawah",
+        "04_streetwear_loft",
+        "pose_saku_santai",
+        "tilt_up",
+        "jj_vertikal",
+        "silent_no_audio",
+        "editorial_softbox"
+      ]
+    },
+    "P19": {
+      "title": "FaceSwap + Karpet Bulu + Tilt Up",
+      "modules": [
+        "faceswap_ready",
+        "01_karpet_bulu_cream",
+        "melambai_tersenyum",
+        "tilt_up",
+        "no_jj_clean",
+        "voice_review_jujur",
+        "ugc_daylight"
+      ]
+    },
+    "P20": {
+      "title": "Korea Minimalist Truck Multi-Angle",
+      "modules": [
+        "model_non_hijab_indo",
+        "02_korea_minimalist",
+        "jalan_santaislow",
+        "truck_right",
+        "no_jj_clean",
+        "voice_racun_energetic",
+        "editorial_softbox"
+      ]
+    },
+    "P21": {
+      "title": "Kamar Estetik Duduk Karpet Bulu",
+      "modules": [
+        "model_hijab_casual",
+        "03_kamar_estetik",
+        "duduk_estetik",
+        "dolly_in",
+        "no_jj_clean",
+        "voice_soft_aesthetic",
+        "ugc_daylight"
+      ]
+    },
+    "P22": {
+      "title": "Anime Hybrid + Neon + JJ Tipis",
+      "modules": [
+        "model_anime_hybrid",
+        "09_neon_cyber_studio",
+        "putar_siluet",
+        "orbit_arc",
+        "jj_tipis",
+        "silent_no_audio",
+        "anime_hybrid_lit"
+      ]
+    },
+    "P23": {
+      "title": "Faceless ASMR Kancing & Jahitan",
+      "modules": [
+        "faceless_dagu_bawah",
+        "02_korea_minimalist",
+        "rapikan_kerah_hijab",
+        "dolly_in",
+        "no_jj_clean",
+        "silent_asmr_foley",
+        "ugc_daylight"
+      ]
+    },
+    "P24": {
+      "title": "Rooftop Sunset + FaceSwap Melambai",
+      "modules": [
+        "faceswap_ready",
+        "07_rooftop_golden_hour",
+        "melambai_tersenyum",
+        "follow_tracking",
+        "jj_tipis",
+        "silent_no_audio",
+        "golden_warm"
+      ]
+    },
+    "P25": {
+      "title": "Vintage Gallery + Low Angle Hero",
+      "modules": [
+        "model_pria_casual",
+        "10_vintage_wood_gallery",
+        "jalan_santaislow",
+        "low_angle_hero",
+        "no_jj_clean",
+        "voice_review_jujur",
+        "editorial_softbox"
+      ]
+    },
+    "P26": {
+      "title": "Taman Bunga + Faceless Skirt Flow",
+      "modules": [
+        "faceless_pinggang_bawah",
+        "08_taman_bunga_soft",
+        "putar_siluet",
+        "orbit_arc",
+        "no_jj_clean",
+        "silent_asmr_foley",
+        "golden_warm"
+      ]
+    },
+    "P27": {
+      "title": "Walk-In Closet + JJ Biasa Outfit Swap",
+      "modules": [
+        "model_non_hijab_indo",
+        "06_walk_in_closet",
+        "putar_siluet",
+        "dolly_out",
+        "jj_biasa",
+        "silent_no_audio",
+        "editorial_softbox"
+      ]
+    },
+    "P28": {
+      "title": "Kafe Aesthetic + FaceSwap Talking",
+      "modules": [
+        "faceswap_ready",
+        "05_kafe_aesthetic",
+        "melambai_tersenyum",
+        "dolly_in",
+        "no_jj_clean",
+        "voice_dubbing_lipsync",
+        "ugc_daylight"
+      ]
+    },
+    "P29": {
+      "title": "Streetwear Loft + JJ Acak Energetic",
+      "modules": [
+        "model_non_hijab_indo",
+        "04_streetwear_loft",
+        "jalan_santaislow",
+        "follow_tracking",
+        "jj_acak",
+        "voice_racun_energetic",
+        "editorial_softbox"
+      ]
+    },
+    "P30": {
+      "title": "Karpet Bulu + Tilt Down Detail Sepatu",
+      "modules": [
+        "faceless_dagu_bawah",
+        "01_karpet_bulu_cream",
+        "jalan_santaislow",
+        "tilt_down",
+        "no_jj_clean",
+        "silent_no_audio",
+        "ugc_daylight"
+      ]
+    },
+    "P31": {
+      "title": "Korea Studio + Anime Hybrid Wave",
+      "modules": [
+        "model_anime_hybrid",
+        "02_korea_minimalist",
+        "melambai_tersenyum",
+        "dolly_in",
+        "jj_tipis",
+        "silent_no_audio",
+        "anime_hybrid_lit"
+      ]
+    },
+    "P32": {
+      "title": "Kamar Estetik + Rapikan Hijab",
+      "modules": [
+        "model_hijab_casual",
+        "03_kamar_estetik",
+        "rapikan_kerah_hijab",
+        "tilt_up",
+        "no_jj_clean",
+        "voice_review_jujur",
+        "ugc_daylight"
+      ]
+    },
+    "P33": {
+      "title": "Neon Studio + Low Angle + JJ Vertikal",
+      "modules": [
+        "model_pria_casual",
+        "09_neon_cyber_studio",
+        "pose_saku_santai",
+        "low_angle_hero",
+        "jj_vertikal",
+        "silent_no_audio",
+        "editorial_softbox"
+      ]
+    },
+    "P34": {
+      "title": "Vintage Gallery + FaceSwap Soft Voice",
+      "modules": [
+        "faceswap_ready",
+        "10_vintage_wood_gallery",
+        "duduk_estetik",
+        "dolly_in",
+        "no_jj_clean",
+        "voice_soft_aesthetic",
+        "golden_warm"
+      ]
+    },
+    "P35": {
+      "title": "Taman Bunga + Follow Walk + JJ Tipis",
+      "modules": [
+        "model_hijab_casual",
+        "08_taman_bunga_soft",
+        "jalan_santaislow",
+        "follow_tracking",
+        "jj_tipis",
+        "silent_no_audio",
+        "golden_warm"
+      ]
+    },
+    "P36": {
+      "title": "Karpet Bulu + Orbit + Voice Racun",
+      "modules": [
+        "model_non_hijab_indo",
+        "01_karpet_bulu_cream",
+        "putar_siluet",
+        "orbit_arc",
+        "no_jj_clean",
+        "voice_racun_energetic",
+        "ugc_daylight"
+      ]
+    },
+    "P37": {
+      "title": "Faceless + Rooftop + Pegang Kain",
+      "modules": [
+        "faceless_dagu_bawah",
+        "07_rooftop_golden_hour",
+        "pegang_kain",
+        "dolly_in",
+        "no_jj_clean",
+        "silent_asmr_foley",
+        "golden_warm"
+      ]
+    },
+    "P38": {
+      "title": "Kafe Aesthetic + Mirror/Stool + JJ Tipis",
+      "modules": [
+        "model_hijab_casual",
+        "05_kafe_aesthetic",
+        "duduk_estetik",
+        "truck_right",
+        "jj_tipis",
+        "silent_no_audio",
+        "ugc_daylight"
+      ]
+    },
+    "P39": {
+      "title": "Streetwear Loft + FaceSwap + JJ Horizontal",
+      "modules": [
+        "faceswap_ready",
+        "04_streetwear_loft",
+        "melambai_tersenyum",
+        "follow_tracking",
+        "jj_horizontal",
+        "silent_no_audio",
+        "editorial_softbox"
+      ]
+    },
+    "P40": {
+      "title": "Ultimate All-in-One Affiliate Showcase",
+      "modules": [
+        "model_hijab_casual",
+        "01_karpet_bulu_cream",
+        "melambai_tersenyum",
+        "tilt_up",
+        "jj_tipis",
+        "voice_review_jujur",
+        "ugc_daylight"
+      ]
+    }
+  }
+}
